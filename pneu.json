@@ -1,0 +1,152 @@
+{
+ "id": "pneu",
+ "title": "ปอดอักเสบ",
+ "items": [
+  {
+   "src": "MCQ ปี 57 · สถานการณ์ที่ 1",
+   "stem": "ต่อมาผู้ป่วย (ชาย 56 ปี โรคไตเรื้อรัง) อาการไม่ดีขึ้น ไปโรงพยาบาล แพทย์วินิจฉัย community-acquired pneumonia และรับไว้รักษาในโรงพยาบาล<br>ได้ยาปฏิชีวนะ: Ceftazidime 2 g IV OD ร่วมกับ Clarithromycin",
+   "q": "เชื้อที่พบบ่อยที่สุดที่ทำให้เกิด community-acquired pneumonia ในผู้ป่วยรายนี้คือข้อใด",
+   "o": [
+    "Acinetobacter baumannii",
+    "Streptococcus pneumoniae",
+    "Pseudomonas aeruginosa",
+    "Staphylococcus aureus",
+    "Burkholderia pseudomallei"
+   ],
+   "a": 1,
+   "w": "<b>Streptococcus pneumoniae เป็นเชื้อที่พบบ่อยที่สุดของปอดอักเสบในชุมชน</b> ทุกช่วงอายุ ตามด้วย <b>H. influenzae, Mycoplasma pneumoniae, Chlamydophila pneumoniae และ Legionella</b> (สามตัวหลังเรียกว่า <b>เชื้อ atypical</b> ซึ่งเป็นเหตุผลที่ต้องให้ macrolide ร่วมด้วย)<br>• <b>Acinetobacter baumannii และ Pseudomonas aeruginosa เป็นเชื้อของปอดอักเสบในโรงพยาบาล</b> (HAP/VAP) หรือผู้ที่มีปัจจัยเสี่ยง เช่น โรคปอดเรื้อรังรุนแรง เคยได้ยาปฏิชีวนะมาก หรือนอนโรงพยาบาลบ่อย<br>• <b>Burkholderia pseudomallei (เมลิออยด์)</b> พบในเกษตรกรภาคอีสาน โดยเฉพาะผู้ป่วยเบาหวาน รักษาด้วย ceftazidime แล้วตามด้วย cotrimoxazole<br>• <b>S. aureus</b> มักตามหลังไข้หวัดใหญ่ และทำให้เกิดฝีในปอด"
+  },
+  {
+   "src": "MCQ ปี 57 · สถานการณ์ที่ 1",
+   "q": "ควรพิจารณาปรับเปลี่ยนการรักษาสำหรับผู้ป่วยรายนี้อย่างไร",
+   "o": [
+    "เปลี่ยน ceftazidime เป็น ceftriaxone",
+    "เปลี่ยน ceftazidime เป็น meropenem",
+    "เปลี่ยน clarithromycin เป็น ciprofloxacin",
+    "เพิ่มขนาด clarithromycin เป็นวันละ 2 ครั้ง",
+    "ไม่ต้องปรับเปลี่ยนการรักษา"
+   ],
+   "a": 0,
+   "w": "<b>Ceftazidime ไม่ใช่ยาที่เหมาะกับปอดอักเสบในชุมชน</b> เพราะเป็น cephalosporin รุ่น 3 ที่<b>เน้นคลุม Pseudomonas แต่ครอบคลุม Streptococcus pneumoniae ได้ไม่ดี</b> ซึ่งเป็นเชื้อหลักของโรคนี้<br>→ ควรเปลี่ยนเป็น <b>ceftriaxone</b> (หรือ cefotaxime) ที่คลุม pneumococcus และ H. influenzae ได้ดี <b>ใช้ร่วมกับ macrolide เพื่อคลุมเชื้อ atypical</b> ซึ่งเป็นสูตรมาตรฐานของ CAP ที่ต้องนอนโรงพยาบาล<br>• <b>การใช้ยาที่กว้างเกินจำเป็นทำให้เกิดเชื้อดื้อยา</b> และ ceftazidime ยัง<b>ต้องปรับขนาดในผู้ป่วยโรคไต</b> ด้วย<br>• <b>Meropenem กว้างเกินไป</b> เก็บไว้สำหรับเชื้อดื้อยาที่ยืนยันแล้ว<br>• <b>Ciprofloxacin ไม่คลุม pneumococcus ดี</b> ถ้าจะใช้ fluoroquinolone ต้องเป็นชนิด respiratory คือ <b>levofloxacin หรือ moxifloxacin</b>"
+  },
+  {
+   "src": "MCQ ปี 57 · สถานการณ์ที่ 1",
+   "q": "หากผลเพาะเชื้อพบว่าเป็น Klebsiella pneumoniae ESBL positive ควรปรับเปลี่ยนยาปฏิชีวนะอย่างไร",
+   "o": [
+    "ไม่ต้องปรับเปลี่ยนการรักษา",
+    "เปลี่ยนเป็น piperacillin/tazobactam",
+    "เปลี่ยนเป็น cefoperazone/sulbactam",
+    "เปลี่ยนเป็น amoxicillin/clavulanate",
+    "เปลี่ยนเป็น imipenem/cilastatin"
+   ],
+   "a": 4,
+   "w": "<b>ESBL (extended-spectrum beta-lactamase)</b> เป็นเอนไซม์ที่ทำลาย <b>penicillin และ cephalosporin ทุกรุ่น รวมถึงรุ่น 3 และ 4 และ aztreonam</b><br>→ ยาที่เป็นมาตรฐานคือ <b>carbapenem</b> เช่น <b>imipenem/cilastatin, meropenem, ertapenem</b> เพราะ<b>ทนต่อ ESBL</b><br>• <b>cilastatin ไม่ใช่ยาฆ่าเชื้อ</b> แต่เป็นตัวยับยั้งเอนไซม์ dehydropeptidase ที่ไต ใส่มาเพื่อ<b>ป้องกัน imipenem ถูกทำลายที่ไตและลดพิษต่อไต</b><br>• <b>ยาผสมกับตัวยับยั้ง beta-lactamase (piperacillin/tazobactam, cefoperazone/sulbactam, amoxicillin/clavulanate) ไม่น่าเชื่อถือใน ESBL</b> โดยเฉพาะการติดเชื้อรุนแรง เพราะอาจล้มเหลวเมื่อเชื้อมีจำนวนมาก<br>• <b>ข้อควรระวังของ imipenem</b>: <b>ชักได้</b> โดยเฉพาะในผู้ที่ไตเสื่อมหรือมีโรคทางสมอง จึงต้อง<b>ปรับขนาดตามไต</b> รายนี้เป็น CKD ยิ่งต้องระวัง"
+  },
+  {
+   "src": "สอบเตรียม PLE-CC1 วันที่ 2 ข้อ 111",
+   "stem": "ผลเพาะเชื้อจากเสมหะพบ gram negative bacilli จำนวนมาก",
+   "q": "ผู้ป่วยรายนี้ไม่ควรได้รับยาปฏิชีวนะในข้อใด",
+   "o": [
+    "Clarithromycin",
+    "Ceftriaxone",
+    "Ceftazidime",
+    "Levofloxacin",
+    "Meropenem"
+   ],
+   "a": 0,
+   "e": [
+    "ถูก: macrolide ครอบคลุมเชื้อที่ไม่มีผนังเซลล์ปกติและแกรมบวกเป็นหลัก ไม่ครอบคลุมแกรมลบรูปแท่งได้ดีพอ",
+    "ครอบคลุม Enterobacteriaceae ได้ดี",
+    "ครอบคลุมแกรมลบรวมถึง Pseudomonas",
+    "fluoroquinolone ครอบคลุมแกรมลบได้ดี",
+    "carbapenem ครอบคลุมกว้างรวมแกรมลบดื้อยา"
+   ],
+   "w": "<b>Macrolide (clarithromycin, azithromycin, erythromycin)</b> ครอบคลุม<b>แกรมบวกและเชื้อก่อโรคปอดอักเสบชนิดผิดแบบ (atypical) ได้แก่ Mycoplasma, Chlamydophila, Legionella</b> และใช้คู่กับ beta-lactam ในปอดอักเสบชุมชนที่รุนแรง · <b>ไม่ใช่ยาสำหรับแกรมลบรูปแท่ง</b> (ยกเว้น azithromycin ต่อ Haemophilus และ Salmonella บางสถานการณ์)<br>• <b>เมื่อเพาะเชื้อพบแกรมลบรูปแท่ง</b> ให้เลือก<b>cephalosporin รุ่น 3, fluoroquinolone, piperacillin/tazobactam หรือ carbapenem</b> และ<b>ปรับยาให้แคบลงตามผลความไว (de-escalation)</b><br>• <b>สงสัย Pseudomonas</b> (เช่น ปอดอักเสบในโรงพยาบาล, หลอดลมพอง, เคยได้ยาปฏิชีวนะมาก) ต้องใช้<b>ceftazidime, cefepime, piperacillin/tazobactam, meropenem หรือ ciprofloxacin/levofloxacin</b>"
+  },
+  {
+   "src": "CC1 ปี 61 ข้อ 106 · CC1 ปี 64 ข้อ 85",
+   "q": "หากเพาะเชื้อโดยใช้อาหารเลี้ยงเชื้อแบบ aerobic จะไม่สามารถตรวจพบเชื้อใด",
+   "o": [
+    "Staphylococcus aureus",
+    "Klebsiella pneumoniae",
+    "Haemophilus influenzae",
+    "Clostridium botulinum",
+    "Escherichia coli"
+   ],
+   "a": 3,
+   "w": "<b>Clostridium เป็นเชื้อที่ไม่ใช้ออกซิเจน (obligate anaerobe)</b> จึง<b>ไม่เจริญในอาหารเลี้ยงเชื้อที่มีออกซิเจน</b> ต้องเพาะในระบบไร้ออกซิเจนและส่งตรวจอย่างถูกวิธี<br><b>เชื้อไร้ออกซิเจนที่ต้องจำ</b>: <b>Clostridium (botulinum, tetani, perfringens, difficile), Bacteroides fragilis, Prevotella, Peptostreptococcus และ Actinomyces</b><br>→ มักพบใน<b>แผลลึก ฝีหนอง การติดเชื้อในช่องท้อง ช่องปากและฟัน และแผลกดทับ</b> มีลักษณะเฉพาะคือ<b>หนองมีกลิ่นเหม็นมาก</b><br>• <b>ยาที่คลุมเชื้อไร้ออกซิเจน</b>: <b>metronidazole, clindamycin, carbapenem, piperacillin/tazobactam, amoxicillin/clavulanate</b><br>• ข้อสำคัญในการส่งตรวจ: ต้อง<b>เก็บสิ่งส่งตรวจในภาชนะที่ไม่มีอากาศและส่งถึงห้องปฏิบัติการเร็วที่สุด</b> ไม่ควรส่งด้วยไม้ป้าย (swab) ธรรมดา เพราะเชื้อตายก่อนเพาะ<br>• S. aureus และ E. coli เป็น <b>facultative anaerobe</b> คือขึ้นได้ทั้งมีและไม่มีออกซิเจน จึงตรวจพบได้"
+  },
+  {
+   "src": "สอบเตรียม PLE-CC1 วันที่ 2 ข้อ 111",
+   "q": "ผลเพาะเชื้อจากเสมหะพบ numerous gram negative bacilli ผู้ป่วยรายนี้ไม่ควรได้รับยาปฏิชีวนะในข้อใด",
+   "o": [
+    "Clarithromycin",
+    "Ceftriaxone",
+    "Ceftazidime",
+    "Levofloxacin",
+    "Meropenem"
+   ],
+   "a": 0,
+   "w": "<b>Clarithromycin (macrolide) ครอบคลุมแบคทีเรียแกรมลบรูปแท่งได้ไม่ดี</b> จุดแข็งของกลุ่ม macrolide อยู่ที่<b>เชื้อแกรมบวกและเชื้อ atypical</b> ได้แก่ <b>Mycoplasma, Chlamydophila และ Legionella</b> จึงไม่เหมาะเมื่อผลเพาะเชื้อยืนยันว่าเป็นแกรมลบรูปแท่งจำนวนมาก<br><b>ยาที่คลุมแกรมลบรูปแท่งได้ดี</b><br>• <b>Ceftriaxone (รุ่น 3)</b> คลุม Enterobacteriaceae เช่น E. coli และ Klebsiella แต่<b>ไม่คลุม Pseudomonas</b><br>• <b>Ceftazidime และ cefepime</b> คลุม <b>Pseudomonas</b> ได้<br>• <b>Levofloxacin</b> คลุมทั้งแกรมลบ แกรมบวก และเชื้อ atypical จึงเรียกว่า respiratory fluoroquinolone<br>• <b>Meropenem</b> คลุมกว้างที่สุดรวม ESBL และเชื้อไร้ออกซิเจน<br>• หลักการสำคัญ: เมื่อได้ผลเพาะเชื้อแล้วต้อง<b>ลดความกว้างของยาลงให้ตรงกับเชื้อ (de-escalation)</b> เพื่อลดการดื้อยา"
+  },
+  {
+   "src": "MCQ ปี 57 ข้อ 6",
+   "q": "ผู้ป่วยมีการติดเชื้อที่ผิวหนังและเนื้อเยื่ออ่อน ควรได้รับยาปฏิชีวนะชนิดรับประทานตามข้อใด",
+   "o": [
+    "Doxycycline",
+    "Chloramphenicol",
+    "Sulfacillin",
+    "Dicloxacillin",
+    "Clindamycin"
+   ],
+   "a": 3,
+   "w": "เชื้อก่อโรคที่พบบ่อยที่สุดของการติดเชื้อผิวหนังและเนื้อเยื่ออ่อนคือ <b>Staphylococcus aureus และ Streptococcus pyogenes</b> → ยาที่เลือกเป็นอันดับแรกคือ <b>penicillin ที่ทนต่อเอนไซม์ penicillinase</b> ซึ่งในรูปกินก็คือ <b>dicloxacillin หรือ cloxacillin</b> (หรือ cephalosporin รุ่นแรก เช่น cephalexin)<br>• <b>วิธีใช้ที่ต้องเน้น</b>: <b>dicloxacillin ต้องกินตอนท้องว่าง 1 ชั่วโมงก่อนอาหาร</b> เพราะอาหารลดการดูดซึมมาก และกินวันละ 4 ครั้ง<br>• <b>Clindamycin ใช้เมื่อแพ้ penicillin หรือสงสัย MRSA</b> แต่<b>เสี่ยงลำไส้อักเสบจาก C. difficile</b><br>• <b>Doxycycline และ cotrimoxazole ใช้เมื่อสงสัย MRSA ที่เกิดในชุมชน</b><br>• <b>Chloramphenicol ไม่ใช้ในข้อบ่งใช้นี้</b> เพราะเสี่ยง<b>ไขกระดูกถูกกด</b><br>• สิ่งที่ต้องประเมินร่วมเสมอคือ<b>มีฝีหรือหนองที่ต้องผ่าระบายหรือไม่</b> เพราะถ้ามี การให้ยาอย่างเดียวจะไม่หาย"
+  },
+  {
+   "src": "MCQ ปี 57 ข้อ 59 · MCQ ปี 58 ข้อ 88",
+   "q": "ยาปฏิชีวนะในข้อใดเป็นทางเลือกแรกสำหรับการรักษาภาวะ spontaneous bacterial peritonitis (SBP)",
+   "o": [
+    "Amoxicillin",
+    "Cefotaxime",
+    "Colistimethate",
+    "Clindamycin",
+    "Norfloxacin ชนิดรับประทาน"
+   ],
+   "a": 1,
+   "w": "<b>SBP คือการติดเชื้อในน้ำในช่องท้องของผู้ป่วยตับแข็งโดยไม่มีรูทะลุของลำไส้</b> เชื้อที่พบบ่อยคือ <b>E. coli, Klebsiella และ Streptococcus pneumoniae</b><br>→ ยาที่เลือกคือ <b>cephalosporin รุ่น 3 ทางหลอดเลือดดำ เช่น cefotaxime หรือ ceftriaxone นาน 5–7 วัน</b> เพราะคลุมเชื้อเหล่านี้ได้ดีและ<b>ซึมเข้าน้ำในช่องท้องได้ดี</b><br>• <b>วินิจฉัยด้วยการเจาะน้ำในช่องท้องแล้วพบเม็ดเลือดขาวชนิดนิวโทรฟิล ≥ 250 เซลล์/ลบ.มม.</b> โดย<b>ไม่ต้องรอผลเพาะเชื้อก็เริ่มยาได้</b><br>• <b>ให้ albumin ร่วมด้วย</b> เพื่อลดการเกิดไตวายจากภาวะ hepatorenal syndrome<br>• <b>Norfloxacin ชนิดกินใช้สำหรับการป้องกัน (prophylaxis)</b> ในผู้ที่เคยเป็น SBP หรือมีเลือดออกจากหลอดอาหาร ไม่ใช่การรักษาระยะเฉียบพลัน<br>• <b>Clindamycin ไม่คลุมแกรมลบ</b> และ <b>colistin เก็บไว้สำหรับเชื้อดื้อยาหลายขนาน</b>"
+  },
+  {
+   "src": "MCQ ปี 61 ข้อ 22",
+   "q": "ข้อใดถูกต้องเกี่ยวกับยา metronidazole",
+   "o": [
+    "ครอบคลุมเชื้อ anaerobe และเชื้อโปรโตซัว",
+    "ควรหลีกเลี่ยงการดื่มนมหรือยาลดกรดร่วมด้วย",
+    "กลไกการออกฤทธิ์คือจับกับ DNA gyrase",
+    "ADR เด่นคือ pseudomembranous colitis",
+    "ไม่ต้องแนะนำให้หลีกเลี่ยงเครื่องดื่มที่มีแอลกอฮอล์"
+   ],
+   "a": 0,
+   "w": "<b>Metronidazole ครอบคลุมเชื้อไร้ออกซิเจน (anaerobe) และโปรโตซัว</b> ได้แก่ <b>Bacteroides, Clostridium, Trichomonas vaginalis, Giardia และ Entamoeba histolytica</b> รวมถึงใช้เป็นส่วนหนึ่งของสูตรกำจัด <b>H. pylori</b><br>• <b>กลไกคือยาถูกรีดิวซ์ภายในเชื้อที่ไม่ใช้ออกซิเจน เกิดอนุมูลอิสระที่ทำลาย DNA ของเชื้อ</b> จึงออกฤทธิ์เฉพาะในสภาวะไร้ออกซิเจน ไม่ใช่การจับ DNA gyrase (ซึ่งเป็นกลไกของ fluoroquinolone)<br>• <b>ต้องเตือนให้งดแอลกอฮอล์ระหว่างใช้ยาและต่ออีก 3 วันหลังหยุดยา</b> เพราะเกิด <b>disulfiram-like reaction</b> คือ<b>หน้าแดง ใจสั่น คลื่นไส้อาเจียนรุนแรง และความดันตก</b> จึงข้อสุดท้ายผิด<br>• <b>ยาที่ต้องเลี่ยงนมและยาลดกรดคือ tetracycline และ fluoroquinolone</b> เพราะโลหะไปจับยา ไม่ใช่ metronidazole<br>• <b>Pseudomembranous colitis เป็น ADR ของ clindamycin</b> ส่วน metronidazole กลับเป็น<b>ยาที่ใช้รักษาภาวะนั้น</b><br>• ADR ของ metronidazole ที่พบบ่อยคือ <b>รสโลหะในปาก คลื่นไส้ ปัสสาวะสีเข้ม</b> และเมื่อใช้นานอาจเกิด<b>ปลายประสาทอักเสบ</b>"
+  },
+  {
+   "src": "CC1 ปี 64 ข้อ 85",
+   "q": "หากนำสิ่งส่งตรวจไปเพาะเชื้อในสภาวะไม่มีออกซิเจน (anaerobic culture) เชื้อใดจะไม่สามารถตรวจพบ",
+   "o": [
+    "Clostridium botulinum",
+    "Staphylococcus aureus",
+    "Haemophilus influenzae",
+    "Escherichia coli",
+    "Klebsiella pneumoniae"
+   ],
+   "a": 2,
+   "e": [
+    "เป็นเชื้อที่ต้องการสภาวะไม่มีออกซิเจนโดยแท้ จึงขึ้นได้ดี",
+    "เจริญได้ทั้งมีและไม่มีออกซิเจน",
+    "ถูก: ต้องการออกซิเจนและปัจจัย X กับ V ในอาหารเลี้ยงเชื้อช็อกโกแลตอะการ์ จึงไม่ขึ้นในสภาวะนี้",
+    "เป็นแบคทีเรียที่เจริญได้ทั้งสองสภาวะ",
+    "เจริญได้ทั้งสองสภาวะเช่นกัน"
+   ],
+   "w": "<b>แบ่งเชื้อตามความต้องการออกซิเจน</b><br>• <b>Obligate aerobe</b> — ต้องมีออกซิเจน: <b>Pseudomonas aeruginosa, Mycobacterium tuberculosis</b><br>• <b>Facultative anaerobe</b> — ได้ทั้งสองแบบ: <b>Enterobacteriaceae (E. coli, Klebsiella), Staphylococcus, Streptococcus</b><br>• <b>Obligate anaerobe</b> — ตายเมื่อมีออกซิเจน: <b>Clostridium, Bacteroides fragilis, Peptostreptococcus</b><br>• <b>Fastidious</b> — ต้องการอาหารเลี้ยงเชื้อพิเศษ: <b>Haemophilus influenzae (ปัจจัย X และ V), Neisseria (Thayer-Martin), Legionella</b><br>→ <b>การเก็บสิ่งส่งตรวจต้องเหมาะกับเชื้อที่สงสัย</b> เช่น หนองจากฝีในช่องท้องต้อง<b>ส่งในภาวะไร้อากาศ</b> และ<b>เก็บก่อนให้ยาปฏิชีวนะ</b>"
+  }
+ ]
+}
