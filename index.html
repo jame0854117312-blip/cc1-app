@@ -893,6 +893,8 @@ a.xr-yc:hover{border-color:var(--violet)}
 .xr-deep summary{cursor:pointer;padding:10px 0;font-weight:600;color:var(--violet)}
 .xr-deep[open] summary{border-bottom:1px solid var(--line);margin-bottom:8px}
 .xr-deep p{margin:0 0 12px}
+.xr-mono{margin:10px 0 2px}
+.xr-mono .btn{font-weight:700}
 </style>
 
 </head>
@@ -8095,6 +8097,8 @@ const xPool=t=>XB.qs.filter(q=>q.t===t);
 const xSrc=k=>XB.src[k]||k;
 const xYear=k=>(xSrc(k).match(/\d{4}$/)||[''])[0];
 const xNew=q=>q.y==='new';
+function xMonoHTML(q){if(!q.mg||typeof POP==='undefined'||!POP[q.mg])return '';
+ return `<p class="xr-mono"><button type="button" class="btn" data-pop="${q.mg}">เปิด ${esc(POP[q.mg].t)} ›</button></p>`}
 function xFigHTML(q){return q.im&&XB.img&&XB.img[q.im]?`<figure class="xr-fig"><img src="${XB.img[q.im]}" alt="ภาพโครงสร้างประกอบโจทย์" loading="lazy"></figure>`:''}
 const xNewTag=q=>xNew(q)?'<span class="xr-newtag">ข้อเสริม · ไม่ใช่ข้อสอบเก่า</span>':'';
 function xFmt(sec){sec=Math.max(0,Math.round(sec));const h=Math.floor(sec/3600),m=Math.floor(sec%3600/60),s=sec%60;return (h?h+':'+String(m).padStart(2,'0'):m)+':'+String(s).padStart(2,'0')}
@@ -8135,7 +8139,7 @@ function xBusy(R,cfg){setNav('exam');const left=R.mode==='timed'?` · เหล�
 /* ---------- หน้าห้องสอบ ---------- */
 let XS={mode:'timed',n:120,scope:'all',topics:null};
 function examHub(){setNav('exam');clearInterval(XT);const R=xGet();const ls=xLess();const total=XB.qs.length;
- const yrs=[...new Set(XB.qs.flatMap(q=>[q.y,...(q.ya||[])]))].filter(k=>k!=='new');const nNew=XB.qs.filter(xNew).length;const best=store.get('examBest',{});const hist=xHist().slice(0,8);
+ const yrs=[...new Set(XB.qs.flatMap(q=>[q.y,...(q.ya||[])]))].filter(k=>k!=='new'&&xYear(k));const nNew=XB.qs.filter(xNew).length;const best=store.get('examBest',{});const hist=xHist().slice(0,8);
  const ic={timed:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg>',practice:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H8l-4 4z"/><path d="M9 10l2 2 4-4"/></svg>'};
  view().innerHTML=`<div class="wrap xr-hub"><div class="xr-head"><div><div class="eyebrow">ข้อสอบเก่า CC1 + MCQ · เฉลยละเอียด</div><h1>ห้องสอบ</h1><p>ข้อสอบย้อนหลังที่เกี่ยวกับบทเรียนในเว็บนี้ เฉลยเรียบเรียงจากสไลด์บทเรียน ทุกข้อบอกปีที่ออก และลิงก์กลับไปอ่านขั้นที่เกี่ยวข้อง</p></div>
  <div class="xr-stats"><span><b>${total-nNew}</b> ข้อสอบเก่า${nNew?` + ข้อเสริม <b>${nNew}</b>`:''}</span><span><b>${ls.length}</b> บท</span><span>ปี <b>${yrs.map(xYear).sort()[0]}–${yrs.map(xYear).sort().pop()}</b></span></div></div>
@@ -8209,7 +8213,7 @@ function xDraw(){const R=xGet(),i=R.cur,id=R.ids[i],q=XQ[id],N=R.ids.length;cons
  const nA=Object.keys(R.ans).length;
  $('#xrStage').innerHTML=`<div class="xr-info"><span class="t">${esc(R.title)} · <b>ข้อ ${i+1}/${N}</b></span>${practice?`<button class="btn" id="xrEnd">จบและดูผล</button>`:`<button class="xr-flag" id="xrFlag" aria-pressed="${!!R.flag[id]}">⚑ ${R.flag[id]?'ทำเครื่องหมายแล้ว':'ทำเครื่องหมายไว้ดูอีกที'}</button>`}</div>
  <div class="xr-prog" aria-hidden="true"><i style="width:${nA/N*100}%"></i></div>
- ${xCaseHTML(q)}${xNewTag(q)}<p class="xr-q"><span class="n">${i+1}</span>${q.q}</p>${xFigHTML(q)}${xOptsHTML(q,R,reveal)}${reveal?xExpHTML(q,R.ans[id]):''}`;
+ ${xCaseHTML(q)}${xNewTag(q)}<p class="xr-q"><span class="n">${i+1}</span>${q.q}</p>${xMonoHTML(q)}${xFigHTML(q)}${xOptsHTML(q,R,reveal)}${reveal?xExpHTML(q,R.ans[id]):''}`;
  $('#xrPos').textContent=`ข้อ ${i+1} / ${N} ▴`;
  const last=i===N-1;$('#xrPrev').disabled=i===0;$('#xrNext').textContent=last?(practice?'ดูผล ›':'ส่งข้อสอบ ›'):'ถัดไป ›';
  $$('#xrStage .xr-o').forEach(b=>b.onclick=()=>xPick(+b.dataset.k));
@@ -15122,6 +15126,23 @@ html.cr-on,html.cr-on body{overflow:hidden}
 
 start();
 
+</script>
+<script>
+try{
+ var _add=function(src,cb){var e=document.createElement('script');e.async=false;e.src=src;if(cb)e.onload=cb;document.head.appendChild(e);return e};
+ _add('renal.js');
+ _add('lessons2.js');
+ _add('ch18.js');
+ _add('qbank2.js');
+ _add('c68.js');
+_add('fig13.js');
+_add('dedup.js');
+_add('exp.js');
+ var chain=['mc_core.js','medchem_ab1.js','medchem_ab2.js','medchem_ns.js','medchem_ah.js','medchem_ppi.js','medchem_av.js','medchem_b2.js'];
+ _add('medchem.js',function(){
+   (function next(i){ if(i>=chain.length){ if(typeof route==='function')route(); return } _add(chain[i],function(){next(i+1)}) })(0);
+ });
+}catch(e){console.error('loader',e)}
 </script>
 </body>
 </html>
